@@ -47,15 +47,6 @@ Tenho interesse em tecnologia, programação e desenvolvimento de softwares, e t
 | [DynamicK](https://github.com/GustavoOliveira-xxx/dynamick-app) | Plataforma de preparação para vestibulares. |
 | [CK Atividades](https://github.com/GustavoOliveira-xxx/ck-atividades) | Repositório de atividades da Conscious Knowledge. |
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=GustavoOliveira-xxx&show_icons=true&theme=transparent&title_color=A855F7&icon_color=EAB308&text_color=C9D1D9&hide_border=true&count_private=true" />
-
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GustavoOliveira-xxx&layout=compact&theme=transparent&title_color=A855F7&text_color=C9D1D9&hide_border=true" />
-</div>
 
 ---
 
